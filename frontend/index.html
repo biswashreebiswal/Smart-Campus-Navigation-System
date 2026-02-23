@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Centurion Campus Navigation</title>
+
+  <!-- Leaflet CSS (CDN) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+q4k6bQG2s6X6GdFfXyVd8b0q1K1vL6+o3Y2Q5k5M=" crossorigin=""/>
+
+  <!-- optional favicon -->
+  <link rel="icon" href="/favicon.ico" />
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Leaflet JS (CDN) – loaded after React mounts we'll use the global L -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-o9N1j6G7u6xrWQqgQ3rWq2rRj1Qx9zK2eV6b0gqXqvI=" crossorigin=""></script>
+
+  <!-- Vite will load /src/main.jsx automatically from the module import in your React entry -->
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
